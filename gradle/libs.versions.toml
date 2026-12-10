@@ -39,7 +39,7 @@ robolectric = "4.18.1"
 slf4j = "1.7.36"
 timber = "5.0.1"
 ktlint = '1.5.0'
-ktlintGradlePlugin = "14.2.0"
+ktlintGradlePlugin = "15.0.0"
 
 [libraries]
 androidx-annotation = { module = "androidx.annotation:annotation", version.ref = "androidxAnnotation" }
