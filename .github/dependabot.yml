@@ -61,3 +61,11 @@ updates:
         - "*"
   commit-message:
     prefix: "chore(deps)"
+# The anki submodule, on AnkiQuest-Anki's master. It is our own fork, so it
+# needs no cooldown.
+- package-ecosystem: gitsubmodule
+  directory: "/"
+  schedule:
+    interval: daily
+  commit-message:
+    prefix: "chore(deps)"
