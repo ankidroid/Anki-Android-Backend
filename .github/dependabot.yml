@@ -55,6 +55,8 @@ updates:
     interval: weekly
   cooldown:
     default-days: 7
+    # AnkiQuest/Infra is our own, so it needs no cooldown.
+    exclude: ["ankiquest-dev"]
   groups:
     nix:
       patterns:
