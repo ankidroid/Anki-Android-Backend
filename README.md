@@ -251,5 +251,6 @@ See [ARCHITECTURE.md](./docs/ARCHITECTURE.md)
 
 ## License
 
-[GPL-3.0 License](./LICENSE)  
+[GPL-3.0 License](./LICENSE) (upstream's code)  
+[AGPL-3.0-or-later](./LICENSES/AGPL-3.0-or-later.txt) (AnkiQuest's additions, listed in [NOTICE](./NOTICE))  
 [AGPL-3.0 Licence](https://github.com/AnkiQuest/AnkiQuest-Anki/blob/master/LICENSE) (anki submodule)

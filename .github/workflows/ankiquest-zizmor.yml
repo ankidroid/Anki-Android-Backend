@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # zizmor's security audit of every workflow here, upstream's included, with
 # the rules in .github/zizmor.yml. It runs in AnkiQuest/Infra's default shell
 # (the android-backend shell has no zizmor), through the shared

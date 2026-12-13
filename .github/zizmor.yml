@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # zizmor's rules for this repository's workflows and actions.
 rules:
   # Third-party actions are pinned to a full commit SHA, which Dependabot

@@ -1,0 +1,47 @@
+AnkiQuest changes
+=================
+
+This repository is AnkiQuest's fork of ankidroid/Anki-Android-Backend,
+licensed under the GNU General Public License, version 3 (see LICENSE).
+Upstream's code keeps that licence and its notices.
+
+AnkiQuest's additions are licensed under the GNU Affero General Public
+License, version 3 or (at your option) any later version
+(AGPL-3.0-or-later); LICENSES/AGPL-3.0-or-later.txt has its text.
+
+The published libraries also contain Anki's backend (the `anki`
+submodule), which is AGPL-3.0-or-later. GPLv3 section 13 allows
+combining the two; the AGPL's network interaction terms apply to the
+combined work.
+
+Files added by AnkiQuest (source files carry
+`SPDX-License-Identifier: AGPL-3.0-or-later`):
+
+- .github/workflows/ankiquest-publish.yml
+- .github/workflows/ankiquest-zizmor.yml
+- .github/zizmor.yml
+- flake.lock
+- flake.nix
+
+Upstream files with AnkiQuest changes. The changes are
+AGPL-3.0-or-later; the rest of each file keeps upstream's licence.
+`git log` shows which lines are ours, and which come from
+Pedrubik2000/kuma3-anki-backend, under upstream's licence:
+
+- .github/dependabot.yml
+- .github/workflows/build-quick.yml
+- .github/workflows/build-release.yml
+- .github/workflows/codeql.yml
+- .gitmodules
+- README.md
+- build_rust/src/main.rs
+- docs/ARCHITECTURE.md
+- gradle.properties
+- rsdroid-android/README.md
+- rsdroid-android/gradle.properties
+- rsdroid-instrumented/src/androidTest/java/net/ankiweb/rsdroid/ankiutil/Shared.kt
+- rsdroid-testing/README.md
+- rsdroid-testing/gradle.properties
+- rsdroid/gradle.properties
+- rslib-bridge/Cargo.toml
+- rust-toolchain.toml
