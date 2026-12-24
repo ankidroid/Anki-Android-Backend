@@ -48,15 +48,15 @@ open class BackendException : RuntimeException {
     ) : BackendException(error) {
         class BackendDbFileTooNewException(
             error: BackendError,
-        ) : BackendException(error)
+        ) : BackendDbException(error)
 
         class BackendDbFileTooOldException(
             error: BackendError,
-        ) : BackendException(error)
+        ) : BackendDbException(error)
 
         class BackendDbLockedException(
             error: BackendError,
-        ) : BackendException(error)
+        ) : BackendDbException(error)
 
         class BackendDbMissingEntityException(
             error: BackendError,

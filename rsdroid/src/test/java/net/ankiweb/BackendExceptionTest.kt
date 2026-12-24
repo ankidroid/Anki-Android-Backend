@@ -33,18 +33,16 @@ class BackendExceptionTest {
 
     @Test
     fun fileTooNewIsTyped() {
-        assertEquals(
-            BackendDbFileTooNewException::class.java,
-            fromDbError("DbError { info: \"\", kind: FileTooNew }").javaClass,
-        )
+        val exception = fromDbError("DbError { info: \"\", kind: FileTooNew }")
+        assertEquals(BackendDbFileTooNewException::class.java, exception.javaClass)
+        assertTrue(exception is BackendDbException)
     }
 
     @Test
     fun fileTooOldIsTyped() {
-        assertEquals(
-            BackendDbFileTooOldException::class.java,
-            fromDbError("DbError { info: \"\", kind: FileTooOld }").javaClass,
-        )
+        val exception = fromDbError("DbError { info: \"\", kind: FileTooOld }")
+        assertEquals(BackendDbFileTooOldException::class.java, exception.javaClass)
+        assertTrue(exception is BackendDbException)
     }
 
     @Test
@@ -57,10 +55,9 @@ class BackendExceptionTest {
 
     @Test
     fun lockedIsTyped() {
-        assertEquals(
-            BackendDbLockedException::class.java,
-            fromDbError("Anki already open, or media currently syncing.").javaClass,
-        )
+        val exception = fromDbError("Anki already open, or media currently syncing.")
+        assertEquals(BackendDbLockedException::class.java, exception.javaClass)
+        assertTrue(exception is BackendDbException)
     }
 
     @Test
